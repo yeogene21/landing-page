@@ -353,28 +353,28 @@ export default function Home() {
             이런 것들을 만들어볼 수 있습니다
           </h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-blue-50 transition-transform duration-500 group-hover:scale-110 dark:bg-blue-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-blue-50 transition-transform duration-500 group-hover:scale-110 dark:bg-blue-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">랜딩페이지</p>
             </div>
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-green-50 transition-transform duration-500 group-hover:scale-110 dark:bg-green-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-green-50 transition-transform duration-500 group-hover:scale-110 dark:bg-green-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">포트폴리오 사이트</p>
             </div>
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-purple-50 transition-transform duration-500 group-hover:scale-110 dark:bg-purple-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-purple-50 transition-transform duration-500 group-hover:scale-110 dark:bg-purple-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">간단한 웹앱</p>
             </div>
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-orange-50 transition-transform duration-500 group-hover:scale-110 dark:bg-orange-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-orange-50 transition-transform duration-500 group-hover:scale-110 dark:bg-orange-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">브랜드 소개 페이지</p>
             </div>
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-pink-50 transition-transform duration-500 group-hover:scale-110 dark:bg-pink-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-pink-50 transition-transform duration-500 group-hover:scale-110 dark:bg-pink-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">프로젝트 데모</p>
             </div>
-            <div className="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 h-12 w-12 rounded-lg bg-yellow-50 transition-transform duration-500 group-hover:scale-110 dark:bg-yellow-950"></div>
+            <div className="group rounded-2xl bg-white p-6 text-center shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900">
+              <div className="mx-auto mb-3 h-12 w-12 rounded-lg bg-yellow-50 transition-transform duration-500 group-hover:scale-110 dark:bg-yellow-950"></div>
               <p className="font-medium text-black dark:text-zinc-50">아이디어 프로토타입</p>
             </div>
           </div>
