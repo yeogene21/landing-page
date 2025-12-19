@@ -304,8 +304,8 @@ export default function Home() {
             이런 분께 추천합니다
           </h2>
           <div className="grid gap-4 sm:grid-cols-2">
-            <div className="group rounded-2xl bg-zinc-50 p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 transition-transform duration-500 group-hover:scale-110 dark:bg-blue-950">
+            <div className="group rounded-2xl bg-zinc-50 p-6 text-center shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
+              <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-blue-100 transition-transform duration-500 group-hover:scale-110 dark:bg-blue-950">
                 <svg className="h-5 w-5 text-blue-600 dark:text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                 </svg>
@@ -313,8 +313,8 @@ export default function Home() {
               <p className="mb-2 text-lg font-semibold text-black dark:text-zinc-50">기획자, 디자이너, 마케터</p>
               <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">아이디어를 직접 구현해보고 싶은 분</p>
             </div>
-            <div className="group rounded-2xl bg-zinc-50 p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-green-100 transition-transform duration-500 group-hover:scale-110 dark:bg-green-950">
+            <div className="group rounded-2xl bg-zinc-50 p-6 text-center shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
+              <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-green-100 transition-transform duration-500 group-hover:scale-110 dark:bg-green-950">
                 <svg className="h-5 w-5 text-green-600 dark:text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
@@ -322,8 +322,8 @@ export default function Home() {
               <p className="mb-2 text-lg font-semibold text-black dark:text-zinc-50">1인 창업가</p>
               <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">프로토타입을 빠르게 만들어보고 싶은 분</p>
             </div>
-            <div className="group rounded-2xl bg-zinc-50 p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-purple-100 transition-transform duration-500 group-hover:scale-110 dark:bg-purple-950">
+            <div className="group rounded-2xl bg-zinc-50 p-6 text-center shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
+              <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-purple-100 transition-transform duration-500 group-hover:scale-110 dark:bg-purple-950">
                 <svg className="h-5 w-5 text-purple-600 dark:text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
                 </svg>
@@ -331,8 +331,8 @@ export default function Home() {
               <p className="mb-2 text-lg font-semibold text-black dark:text-zinc-50">비전공자</p>
               <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">코딩 경험이 전혀 없지만 도전해보고 싶은 분</p>
             </div>
-            <div className="group rounded-2xl bg-zinc-50 p-6 shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
-              <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-orange-100 transition-transform duration-500 group-hover:scale-110 dark:bg-orange-950">
+            <div className="group rounded-2xl bg-zinc-50 p-6 text-center shadow-sm ring-1 ring-zinc-200 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg dark:bg-zinc-900 dark:ring-zinc-800">
+              <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-orange-100 transition-transform duration-500 group-hover:scale-110 dark:bg-orange-950">
                 <svg className="h-5 w-5 text-orange-600 dark:text-orange-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                 </svg>
